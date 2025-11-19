@@ -1,0 +1,6 @@
+[
+  {"id": 1, "usuario": "admin", "password": "admin123", "nombre": "Admin Starbucks", "rol": "admin", "sede": "Oficina Central"},
+  {"id": 2, "usuario": "cajero1", "password": "cajero123", "nombre": "Gael Cajero", "rol": "cajero", "sede": "Miraflores"},
+  {"id": 3, "usuario": "barista1", "password": "barista123", "nombre": "Ana Barista", "rol": "barista", "sede": "Miraflores"},
+  {"id": 4, "usuario": "super1", "password": "super123", "nombre": "Sofia Supervisor", "rol": "supervisor", "sede": "Miraflores"}
+]

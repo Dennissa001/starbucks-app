@@ -1,0 +1,8 @@
+[
+  {"producto": "Latte", "stock": 50, "punto_reorden": 10},
+  {"producto": "Cappuccino", "stock": 40, "punto_reorden": 8},
+  {"producto": "Mocha", "stock": 30, "punto_reorden": 6},
+  {"producto": "Frappuccino", "stock": 35, "punto_reorden": 7},
+  {"producto": "Cookie", "stock": 60, "punto_reorden": 15},
+  {"producto": "Muffin", "stock": 45, "punto_reorden": 12}
+]
